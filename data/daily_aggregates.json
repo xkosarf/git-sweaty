@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:05:28.826530+00:00",
+  "generated_at": "2026-11-29T15:06:58.677345+00:00",
   "years": {
     "2018": {
       "OtherSports": {
@@ -8138,6 +8138,15 @@
           "distance": 3077.4,
           "elevation_gain": 45.0,
           "moving_time": 2631.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            21166261789
+          ],
+          "count": 1,
+          "distance": 2742.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3625.0
         }
       },
       "Ride": {
