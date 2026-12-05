@@ -6245,6 +6245,18 @@
       "hour": 16,
       "type": "WeightTraining",
       "year": 2026
+    },
+    {
+      "date": "2026-12-04",
+      "hour": 19,
+      "type": "OtherSports",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 13,
+      "type": "OtherSports",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -14403,6 +14415,24 @@
           "distance": 3427.5,
           "elevation_gain": 0.0,
           "moving_time": 3948.0
+        },
+        "2026-12-04": {
+          "activity_ids": [
+            21229509418
+          ],
+          "count": 1,
+          "distance": 3915.3,
+          "elevation_gain": 0.0,
+          "moving_time": 4477.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            21237057293
+          ],
+          "count": 1,
+          "distance": 956.7,
+          "elevation_gain": 0.0,
+          "moving_time": 1207.0
         }
       },
       "Ride": {
@@ -15478,7 +15508,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T14:21:39.260988+00:00",
+  "generated_at": "2026-12-05T15:15:02.481997+00:00",
   "type_meta": {
     "OtherSports": {
       "accent": "#f5c2ff",
