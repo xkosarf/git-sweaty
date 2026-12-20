@@ -10508,5 +10508,15 @@
     "start_date_local": "2026-12-19T10:01:06Z",
     "type": "OtherSports",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 2876.3,
+    "elevation_gain": 0.0,
+    "id": 21407226363,
+    "moving_time": 3533.0,
+    "start_date_local": "2026-12-20T10:10:30Z",
+    "type": "OtherSports",
+    "year": 2026
   }
 ]
