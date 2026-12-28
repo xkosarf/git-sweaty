@@ -10528,5 +10528,15 @@
     "start_date_local": "2026-12-21T13:25:37Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 3857.9,
+    "elevation_gain": 0.0,
+    "id": 21486875787,
+    "moving_time": 4515.0,
+    "start_date_local": "2026-12-27T14:48:39Z",
+    "type": "OtherSports",
+    "year": 2026
   }
 ]
